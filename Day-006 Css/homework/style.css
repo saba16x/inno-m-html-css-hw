@@ -1,0 +1,25 @@
+body{
+    background-color: silver;
+}
+h1{
+    text-align: center;
+    color: darkcyan;
+}
+.div1{
+    background-color: darkviolet;
+    width: 160px;
+    height: 125px;
+    text-align: center;
+}
+.ul1{
+    font-size: 18px;
+}
+.div2{
+    background-color: darkgreen;
+    width: 160px;
+    height: 125px;
+    text-align: center;
+}
+.ul2{
+    font-size: 18px;
+}

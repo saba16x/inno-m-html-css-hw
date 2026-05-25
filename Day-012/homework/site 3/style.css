@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: grid;
+    grid-template-rows: repeat(4, 100px);
+    max-width: 900px;
+    grid-template-columns:repeat(5, 1fr) ;
+    gap: 15px;
+    background-color: gray;
+}
+.cont1{
+    background-color: darkred;
+    grid-row: span 2 ;
+}
+.cont2{
+    background-color: cyan;
+    grid-column: span 2;
+}
+.cont3{
+    background-color: darkgoldenrod;
+    grid-column: span 2;
+}
+.cont4{
+    background-color: darkgoldenrod;
+    grid-row: span 2;
+}
+.cont5{
+    background-color: snow;
+    grid-row: span 2;
+    grid-column: span 2;
+}
+.cont6{
+    background-color: darkred;
+    grid-row: span 3;
+}
+.cont7{
+    background-color: snow;
+    grid-row: span 2;
+}
+.cont8{
+    background-color: darkred;
+    grid-column: span 2;
+}
+.cont9{
+    background-color: cyan;
+}

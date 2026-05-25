@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main{
+    width: 50%;
+    display: grid;
+    margin: 0 auto;
+    grid-template-rows: 200px 200px;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+.a{
+    grid-column: 1/3;
+    grid-row: 1/2;
+    background-color: silver;
+}
+.b{
+    grid-column: 3/4;
+    grid-row: 1/3;
+    background-color: silver;
+}
+.c{
+    grid-column: 1/2;
+    grid-row: 2/3;
+    background-color: silver;
+}
+.d{
+    grid-column: 2/3;
+    grid-row: 2/3;
+    background-color: silver;
+}
+.cont{
+    border-radius: 12px;   
+    padding: 60px;
+    font-size: 50px ;
+}

@@ -1,0 +1,28 @@
+body{
+    background-color: black;
+}
+
+h1{
+    color: yellow;
+    text-align: center;
+}
+.html-color{
+    color: white;
+    font-size: 25px;
+}
+.css-color{
+    color: grey;
+    font-size: 25px;
+}
+.html{
+    background-color: darkblue;
+    width: 120px;
+    height: 80px;
+    text-align: center;
+}
+.css{
+    background-color: darkgreen;
+    width: 120px;
+    height: 80px;
+    text-align: center;
+}

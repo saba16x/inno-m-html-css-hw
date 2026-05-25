@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: grid;
+    max-width: 800px;
+    grid-template-columns:repeat(4, 1fr) ;
+    gap: 15px;
+}
+div{
+    background-color:red;
+    padding: 45px;
+}
+.cont1, .cont8, .cont11{
+    grid-row: span 2;
+}
+.cont2, .cont5, .cont7, .cont9, .cont12, .cont15, .cont17{
+    grid-column: span 2;
+}
+/* .cont1{
+    grid-row: span 2;
+}
+.cont2{
+    grid-column: span 2;
+}
+.cont5{
+    grid-column: span 2;
+}
+.cont7{
+    grid-column: span 2;
+}
+.cont8{
+    grid-row: span 2;
+}
+.cont9{
+    grid-column: span 2;
+}
+.cont11{
+    grid-row: span 2;
+}
+.cont12{
+    grid-column: span 2;
+}
+.cont15{
+    grid-column: span 2;
+}
+.cont17{
+    grid-column: span 2;
+} */

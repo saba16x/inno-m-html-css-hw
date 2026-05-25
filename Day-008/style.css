@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&display=swap');
+
+*{  
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: hsl(30, 38%, 92%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 800px;
+}
+button{
+    cursor: pointer;
+}
+.cont{
+    background-color: hsl(0, 0%, 100%);
+    width: 580px;
+    display: flex;
+    border-radius: 18px;
+    overflow: hidden;
+    height: 427px;
+}
+.img{
+    width: 260px;
+    height: 100%;
+}
+.perfume{
+    font-family: Montserrat ;
+    font-weight: 700, 500;
+    margin-top: 17px;
+    color: hsl(228, 12%, 48%);
+    font-size: 12px;
+}
+.heading{
+    font-family: Fraunces;
+    color: hsl(212, 21%, 14%);
+    margin-bottom: 17px;
+    margin-top: 17px;
+    line-height: 32px;
+
+}
+.big-text{
+    font-family: Montserrat;
+    color: hsl(228, 12%, 48%);
+    margin-bottom: 17px;
+    line-height: 23px;
+}
+
+.but{
+    background-color:  hsl(158, 36%, 37%);
+    border: none;
+    width: 100%;
+    height: 55px;
+    color: white;
+    font-size: 16px;
+    align-items: center;
+    border-radius: 10px;
+    font-family: Montserrat ;
+}
+.pay{
+    margin-top: 15px;
+    margin-bottom: 15px;
+    align-items: center;
+    
+}
+.price{
+    display: flex;
+    align-items: center;
+    margin-bottom: 17px;
+    gap: 20px;
+    font-family: Fraunces;
+}
+.left{
+    color: hsl(158, 36%, 37%)
+}
+.right{
+    color: hsl(228, 12%, 48%);
+    font-size: 13px;
+}
+.text{
+   padding-top: 17px;
+   padding-bottom: 17px;
+   padding-left: 30px;
+   padding-right: 30px;
+   align-items: center;
+}

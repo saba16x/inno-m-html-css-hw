@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: grid;
+    grid-template-columns:repeat(12, 1fr) ;
+    gap: 15px;
+}
+.cont{
+    padding: 45px;
+    background-color: darkgreen;
+    color: white;
+
+}
+.cont1{
+    grid-column:span 12;
+}
+.cont2, .cont3{
+    grid-column: span 6;
+}
+.cont4,.cont5,.cont6{
+    grid-column: span 4;
+}
+.cont7, .cont8, .cont9, .cont10{
+    grid-column: span 3;
+}
+.cont11, .cont12, .cont13, .cont14, .cont15, .cont16{
+    grid-column: span 2;
+}

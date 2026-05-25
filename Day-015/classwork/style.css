@@ -1,0 +1,25 @@
+.box{
+    background-color: red;
+    height: 300px;
+    width: 300px;
+    opacity: 0.1;
+    animation-name:box;
+    animation-duration: 5s;
+}
+@keyframes box {
+    from{
+        transform: translateX(0);
+        width: 300px;
+        height: 300px;
+        opacity: 0.1;
+    }
+    to{
+        transform: translateX(500px);
+        opacity: 1;
+        width: 600px;
+        height: 600px;
+        border-radius: 50%;
+        background-color: gold;
+
+    }
+}
